@@ -8,8 +8,8 @@ I'm eager to build new blockchain and web applications requiring solid knowledge
 - 🤝  I'm open to collaborating on all projects loving me
 - ⚡  I love to see football matches, but can't play well LOL.
 <br/>
-<a href="https://www.github.com/tboy1109" target="_blank" rel="noreferrer"><img
-                  src="https://img.shields.io/github/followers/tboy1109?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a>
+<a href="https://www.github.com/tboy1121" target="_blank" rel="noreferrer"><img
+                  src="https://img.shields.io/github/followers/tboy1121?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a>
 
 ### Skills
 
@@ -89,21 +89,20 @@ I'm eager to build new blockchain and web applications requiring solid knowledge
 ### Socials
 
 <p align="left">
-      <a href="https://discord.com/users/rising_star120" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" /></a>
-      <a href="https://www.github.com/tboy1109" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /></a>
-      <a href="https://t.me/topdev204" target="_blank" rel="noreferrer"><img src="https://web.telegram.org/a/favicon.svg" width="32" height="32" /></a>
-      <a href="https://www.linkedin.com/in/logan-collins-0a4b31330" target="_blank" rel="noreferrer"><img src="https://static.licdn.com/aero-v1/sc/h/al2o9zrvru7aqj8e1x2rzsrca" width="32" height="32" /></a>
+      <a href="https://discord.com/users/1432262439923224630" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" /></a>
+      <a href="https://www.github.com/tboy1121" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /></a>
+      <a href="https://t.me/hermes1108" target="_blank" rel="noreferrer"><img src="https://web.telegram.org/a/favicon.svg" width="32" height="32" /></a>
 </p>
 
 ### Badges
 
 <div style="display:flex;flex-direction:row;gap:20px;">
 <p style="display:flex;flex-direction:column;">
-<a href="http://www.github.com/tboy1109"><img src="https://github-readme-stats.vercel.app/api?username=tboy1109&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="tboy1109's GitHub stats" /></a>
-<a href="http://www.github.com/tboy1109"><img
-src="https://github-readme-streak-stats.herokuapp.com/?user=tboy1109&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+<a href="http://www.github.com/tboy1121"><img src="https://github-readme-stats.vercel.app/api?username=tboy1121&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="tboy1121's GitHub stats" /></a>
+<a href="http://www.github.com/tboy1121"><img
+src="https://github-readme-streak-stats.herokuapp.com/?user=tboy1121&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
 </p>
-<a href="https://github.com/tboy1109"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tboy1109&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+<a href="https://github.com/tboy1121"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tboy1121&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
 </div>
 <!-- 
 <b>Top Repositories</b>
